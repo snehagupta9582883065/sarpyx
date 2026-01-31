@@ -100,7 +100,7 @@ export function ServiceLayout({
 
                     <Reveal width="100%" delay={0.3}>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                            <Link href="/contact" className="btn-kalatram btn-action py-5 px-10 text-lg w-full sm:w-auto">
+                            <Link href="/contact" className="btn-KalayanDrishti btn-action py-5 px-10 text-lg w-full sm:w-auto">
                                 Get a Quote
                             </Link>
                             <Link href="/portfolio" className="py-5 px-10 text-lg font-bold text-[#004c8c] hover:bg-blue-50 rounded-full transition-colors w-full sm:w-auto flex items-center justify-center gap-2">
@@ -198,7 +198,7 @@ export function ServiceLayout({
                         <p className="text-blue-100 text-xl font-medium mb-10 max-w-2xl mx-auto">
                             Let's discuss how our {title} services can grow your business.
                         </p>
-                        <Link href="/contact" className="btn-kalatram bg-white text-[#004c8c] hover:bg-gray-100 py-5 px-12 text-lg shadow-xl inline-flex items-center gap-2 border-none">
+                        <Link href="/contact" className="btn-KalayanDrishti bg-white text-[#004c8c] hover:bg-gray-100 py-5 px-12 text-lg shadow-xl inline-flex items-center gap-2 border-none">
                             Get Your Free Proposal <ArrowRight size={20} />
                         </Link>
                     </Reveal>

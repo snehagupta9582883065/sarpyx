@@ -10,15 +10,17 @@ interface RevealProps {
     delay?: number
     duration?: number
     y?: number
+    className?: string
 }
 
-export const Reveal = ({ children, width = "fit-content", delay = 0, duration = 0.5, y = 30 }: RevealProps) => {
+export const Reveal = ({ children, width = "fit-content", delay = 0, duration = 0.5, y = 30, className }: RevealProps) => {
     const ref = useRef(null)
     const isInView = useInView(ref, { once: true, margin: "-100px" })
 
     return (
-        <div ref={ref} style={{ position: "relative", width, overflow: "hidden" }}>
+        <div ref={ref} className={className} style={{ position: "relative", width, height: className?.includes("h-full") ? "100%" : "auto" }}>
             <motion.div
+                className={className?.includes("h-full") ? "h-full" : ""}
                 variants={{
                     hidden: { opacity: 0, y },
                     visible: { opacity: 1, y: 0 },

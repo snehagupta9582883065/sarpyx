@@ -21,6 +21,7 @@ module.exports = {
             },
             animation: {
                 blob: "blob 7s infinite",
+                gradient: "gradient 6s linear infinite",
             },
             keyframes: {
                 blob: {
@@ -36,6 +37,10 @@ module.exports = {
                     "100%": {
                         transform: "translate(0px, 0px) scale(1)",
                     },
+                },
+                gradient: {
+                    "0%, 100%": { "background-position": "0% 50%" },
+                    "50%": { "background-position": "100% 50%" },
                 },
             },
         },

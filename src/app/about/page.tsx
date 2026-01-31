@@ -40,22 +40,22 @@ export default function AboutPage() {
             <section className="pt-32 pb-20 px-6">
                 <div className="container max-w-[1400px] mx-auto text-center">
                     <Reveal width="100%">
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-50 border border-blue-100/50 text-blue-700 text-[11px] font-extrabold uppercase tracking-widest mb-6">
-                            About Kalatram
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-50 border border-slate-100 text-[#00134d] text-[11px] font-black uppercase tracking-widest mb-6">
+                            About Sarpyx
                         </div>
                     </Reveal>
 
                     <Reveal width="100%" delay={0.1}>
-                        <h1 className="text-4xl md:text-4xl lg:text-7xl font-black text-[#212529] mb-8 tracking-tighter leading-[1] max-w-5xl mx-auto">
+                        <h1 className="heading-xl mb-8">
                             We Engineer   <br />
-                            <span className="text-[#004c8c]">
+                            <span className="text-[#00b5ad]">
                                 Digital Success
                             </span>
                         </h1>
                     </Reveal>
 
                     <Reveal width="100%" delay={0.2}>
-                        <p className="text-xl md:text-2xl text-gray-500 max-w-4xl mx-auto leading-relaxed font-medium">
+                        <p className="text-xl md:text-2xl text-slate-500 max-w-4xl mx-auto leading-relaxed font-bold uppercase tracking-tight">
                             Founded in 2010, we've grown from a small basement team to a global powerhouse of 500+ strategists, designers, and developers.
                         </p>
                     </Reveal>
@@ -96,14 +96,14 @@ export default function AboutPage() {
             </section>
 
             {/* Stats Section */}
-            <section className="py-20 bg-[#004c8c] text-white">
+            <section className="py-20 bg-[#00134d] text-white">
                 <div className="container max-w-[1400px] mx-auto px-6">
                     <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
                         {stats.map((stat, i) => (
                             <Reveal key={i} delay={i * 0.1}>
                                 <div className="p-6">
                                     <div className="text-5xl md:text-6xl font-black mb-4">{stat.value}</div>
-                                    <div className="text-sm font-bold uppercase tracking-widest opacity-70">{stat.label}</div>
+                                    <div className="text-[10px] font-black uppercase tracking-[0.3em] text-[#00b5ad]">{stat.label}</div>
                                 </div>
                             </Reveal>
                         ))}
@@ -116,20 +116,20 @@ export default function AboutPage() {
                 <div className="container max-w-[1400px] mx-auto">
                     <div className="text-center mb-20">
                         <Reveal width="100%">
-                            <span className="text-[#f68d2e] font-bold uppercase tracking-widest text-sm mb-4 block">Our Values</span>
-                            <h2 className="text-4xl md:text-5xl font-black text-[#212529]">What Drives Us</h2>
+                            <span className="text-[#00b5ad] font-black uppercase tracking-[0.3em] text-[10px] mb-4 block">Our Values</span>
+                            <h2 className="heading-lg">What Drives Us</h2>
                         </Reveal>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
                         {values.map((item, i) => (
                             <Reveal key={i} delay={i * 0.1}>
-                                <div className="text-center p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all duration-300">
-                                    <div className="w-20 h-20 rounded-full bg-white mx-auto flex items-center justify-center text-[#004c8c] shadow-sm mb-8">
+                                <div className="text-center p-12 rounded-[40px] bg-slate-50 border border-slate-100 hover:shadow-2xl hover:shadow-[#00b5ad]/10 transition-all duration-700 group">
+                                    <div className="w-20 h-20 rounded-3xl bg-white mx-auto flex items-center justify-center text-[#00134d] shadow-sm mb-8 group-hover:bg-[#00134d] group-hover:text-white transition-all duration-500">
                                         <item.icon size={36} />
                                     </div>
-                                    <h3 className="text-2xl font-bold mb-4">{item.title}</h3>
-                                    <p className="text-gray-500 leading-relaxed font-medium">{item.desc}</p>
+                                    <h3 className="text-2xl font-black mb-4 uppercase tracking-tighter">{item.title}</h3>
+                                    <p className="text-slate-500 leading-relaxed font-bold">{item.desc}</p>
                                 </div>
                             </Reveal>
                         ))}
@@ -138,12 +138,12 @@ export default function AboutPage() {
             </section>
 
             {/* CTA */}
-            <section className="py-32 px-6 border-t border-gray-100">
+            <section className="py-32 px-6 border-t border-slate-100">
                 <div className="container max-w-4xl mx-auto text-center">
                     <Reveal width="100%">
-                        <h2 className="text-5xl font-black mb-8">Want to join the team?</h2>
-                        <p className="text-xl text-gray-500 mb-12">We're always looking for exceptional talent.</p>
-                        <Link href="/careers" className="btn-kalatram btn-action py-5 px-12 text-xl inline-flex">
+                        <h2 className="heading-lg mb-8 uppercase">Want to join the team?</h2>
+                        <p className="text-xl text-slate-500 mb-12 font-bold uppercase tracking-tight">We're always looking for exceptional talent.</p>
+                        <Link href="/careers" className="btn-sarpyx btn-action py-5 px-12 text-[10px] font-black inline-flex uppercase tracking-[0.2em] rounded-full">
                             View Open Positions
                         </Link>
                     </Reveal>

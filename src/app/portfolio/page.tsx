@@ -130,26 +130,26 @@ export default function PortfolioPage() {
             <section className="pt-32 pb-20 px-6">
                 <div className="container max-w-[1400px] mx-auto text-center">
                     <Reveal width="100%">
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-50 border border-blue-100/50 text-blue-700 text-[11px] font-extrabold uppercase tracking-widest mb-6">
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-50 border border-slate-100 text-[#00134d] text-[11px] font-extrabold uppercase tracking-widest mb-6">
                             <span className="relative flex h-2 w-2">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00b5ad] opacity-75"></span>
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00134d]"></span>
                             </span>
                             Selected Work
                         </div>
                     </Reveal>
 
                     <Reveal width="100%" delay={0.1}>
-                        <h1 className="text-4xl md:text-4xl lg:text-7xl font-black text-[#212529] mb-8 tracking-tighter leading-[1] max-w-5xl mx-auto">
+                        <h1 className="heading-xl mb-8">
                             Crafting Digital <br />
-                            <span className="text-[#004c8c]">
+                            <span className="text-[#00b5ad]">
                                 Products.
                             </span>
                         </h1>
                     </Reveal>
 
                     <Reveal width="100%" delay={0.2}>
-                        <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed font-medium">
+                        <p className="text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed font-bold">
                             From initial concept to launch, we partner with visionaries to build modern products and scalable brands.
                         </p>
                     </Reveal>
@@ -161,22 +161,22 @@ export default function PortfolioPage() {
                 {portfolioCategories.map((category, catIndex) => (
                     <section key={category.id} className="container max-w-[1400px] mx-auto px-6">
                         {/* Category Header */}
-                        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-gray-100 pb-8 gap-6">
+                        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-slate-100 pb-8 gap-6">
                             <div className="flex-1 min-w-0">
                                 <Reveal width="100%">
                                     <div className="flex items-center gap-4 mb-4">
-                                        <div className="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-[#004c8c]">
+                                        <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#00134d]">
                                             <category.icon size={24} />
                                         </div>
-                                        <h2 className="text-3xl md:text-4xl font-bold text-[#212529]">{category.title}</h2>
+                                        <h2 className="text-3xl md:text-4xl font-black text-slate-950 uppercase tracking-tighter">{category.title}</h2>
                                     </div>
-                                    <p className="text-lg text-gray-500 max-w-xl">{category.description}</p>
+                                    <p className="text-lg text-slate-500 max-w-xl font-medium">{category.description}</p>
                                 </Reveal>
                             </div>
                             <Reveal delay={0.2}>
                                 <Link
                                     href="/contact"
-                                    className="hidden md:inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-blue-100 text-[#004c8c] font-bold uppercase tracking-wider text-xs shadow-sm hover:bg-[#004c8c] hover:text-white hover:border-[#004c8c] hover:shadow-md transition-all group whitespace-nowrap"
+                                    className="hidden md:inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-slate-200 text-[#00134d] font-black uppercase tracking-wider text-xs shadow-sm hover:bg-[#00134d] hover:text-white hover:border-[#00134d] hover:shadow-md transition-all group whitespace-nowrap"
                                 >
                                     Start a Project <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
@@ -188,9 +188,8 @@ export default function PortfolioPage() {
                             {category.projects.map((project, projIndex) => (
                                 <Reveal key={projIndex} delay={projIndex * 0.1}>
                                     <div className="group cursor-pointer">
-                                        <div className="relative overflow-hidden rounded-2xl mb-6 aspect-[16/10] bg-gray-100">
-                                            <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors z-10 duration-500" />
-                                            {/* Note: Using standard img for now since we don't have configured domains, but utilizing Next Image structure */}
+                                        <div className="relative overflow-hidden rounded-2xl mb-6 aspect-[16/10] bg-slate-100">
+                                            <div className="absolute inset-0 bg-black/5 group-hover:bg-[#00134d]/10 transition-colors z-10 duration-500" />
                                             <img
                                                 src={project.image}
                                                 alt={project.title}
@@ -200,7 +199,7 @@ export default function PortfolioPage() {
                                             {/* Floating Info */}
                                             <div className="absolute bottom-6 left-6 z-20 flex flex-wrap gap-2">
                                                 {project.tags.map(tag => (
-                                                    <span key={tag} className="px-3 py-1 bg-white/90 backdrop-blur-sm shadow-sm rounded-full text-xs font-bold text-[#004c8c] uppercase tracking-wide">
+                                                    <span key={tag} className="px-3 py-1 bg-white/90 backdrop-blur-sm shadow-sm rounded-full text-[10px] font-black text-[#00134d] uppercase tracking-wide">
                                                         {tag}
                                                     </span>
                                                 ))}
@@ -209,14 +208,14 @@ export default function PortfolioPage() {
 
                                         <div className="flex justify-between items-start">
                                             <div>
-                                                <h3 className="text-2xl font-bold text-[#212529] mb-2 group-hover:text-[#004c8c] transition-colors">
+                                                <h3 className="text-2xl font-black text-slate-950 mb-2 group-hover:text-[#00b5ad] transition-colors uppercase tracking-tight">
                                                     {project.title}
                                                 </h3>
-                                                <p className="text-gray-500 font-medium">
+                                                <p className="text-slate-500 font-bold">
                                                     {project.subtitle}
                                                 </p>
                                             </div>
-                                            <div className="w-10 h-10 rounded-full border border-gray-100 flex items-center justify-center text-gray-400 group-hover:bg-[#004c8c] group-hover:text-white group-hover:border-[#004c8c] transition-all">
+                                            <div className="w-10 h-10 rounded-full border border-slate-100 flex items-center justify-center text-slate-400 group-hover:bg-[#00134d] group-hover:text-white group-hover:border-[#00134d] transition-all">
                                                 <ExternalLink size={18} />
                                             </div>
                                         </div>
@@ -229,13 +228,13 @@ export default function PortfolioPage() {
             </div>
 
             {/* Bottom CTA */}
-            <section className="py-20 bg-gray-50 border-t border-gray-100">
+            <section className="py-20 bg-slate-50 border-t border-slate-100">
                 <div className="container max-w-4xl mx-auto px-6 text-center">
                     <Reveal width="100%">
-                        <h2 className="text-4xl md:text-5xl font-black text-[#212529] mb-8">
+                        <h2 className="heading-lg mb-8">
                             Let's build something amazing.
                         </h2>
-                        <Link href="/contact" className="btn-webfx btn-action py-5 px-12 text-xl inline-flex shadow-xl hover:-translate-y-1 transition-transform">
+                        <Link href="/contact" className="btn-sarpyx btn-action py-5 px-12 text-xl inline-flex shadow-xl hover:-translate-y-1 transition-transform">
                             Get Your Proposal
                         </Link>
                     </Reveal>

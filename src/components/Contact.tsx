@@ -35,7 +35,7 @@ export function Contact() {
                                 </div>
                                 <div>
                                     <p className="text-sm text-foreground/40 font-medium">Email Us</p>
-                                    <p className="text-lg font-bold">hello@kalatram.ai</p>
+                                    <p className="text-lg font-bold">hello@KalayanDrishti.ai</p>
                                 </div>
                             </div>
                             <div className="flex items-center gap-4">

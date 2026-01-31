@@ -63,24 +63,28 @@ const articles = [
     }
 ]
 
+// ... (imports)
+
+// ... (articles array)
+
 export default function BlogPage() {
     return (
         <main className="min-h-screen bg-white">
             <Navbar />
 
             {/* Hero Section */}
-            <section className="pt-32 pb-16 px-6 bg-[#f8f9fa]">
+            <section className="pt-32 pb-16 px-6 bg-slate-50">
                 <div className="container max-w-[1400px] mx-auto text-center">
                     <Reveal width="100%">
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-100/50 border border-blue-200 text-blue-700 text-[11px] font-extrabold uppercase tracking-widest mb-6">
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#00b5ad]/5 border border-[#00b5ad]/20 text-[#00b5ad] text-[11px] font-extrabold uppercase tracking-widest mb-6">
                             Startup Insights
                         </div>
                     </Reveal>
 
                     <Reveal width="100%" delay={0.1}>
-                        <h1 className="text-4xl md:text-4xl lg:text-7xl font-black text-[#212529] mb-8 tracking-tighter leading-[1] max-w-5xl mx-auto">
+                        <h1 className="text-4xl md:text-4xl lg:text-7xl font-black text-slate-950 mb-8 tracking-tighter leading-[1] max-w-5xl mx-auto">
                             Tactical Advice for  <br />
-                            <span className="text-[#004c8c]">
+                            <span className="text-[#00b5ad]">
                                 Building & Scaling
                             </span>
                         </h1>
@@ -101,7 +105,7 @@ export default function BlogPage() {
                                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000"
                                 />
                                 <div className="absolute bottom-0 left-0 w-full p-8 md:p-16 z-20">
-                                    <span className="bg-[#f68d2e] text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 inline-block">
+                                    <span className="bg-[#00b5ad] text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 inline-block">
                                         Must Read
                                     </span>
                                     <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 max-w-4xl leading-tight">
@@ -124,30 +128,30 @@ export default function BlogPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
                         {articles.map((article, i) => (
                             <Reveal key={i} delay={i * 0.1}>
-                                <div className="group flex flex-col h-full bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-100">
+                                <div className="group flex flex-col h-full bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-slate-100">
                                     <div className="relative h-60 overflow-hidden">
                                         <img
                                             src={article.image}
                                             alt={article.title}
                                             className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
                                         />
-                                        <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide text-[#004c8c]">
+                                        <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide text-[#00134d]">
                                             {article.category}
                                         </div>
                                     </div>
                                     <div className="p-8 flex-1 flex flex-col">
-                                        <div className="flex items-center gap-4 text-xs text-gray-400 mb-4 font-semibold uppercase tracking-wider">
+                                        <div className="flex items-center gap-4 text-xs text-slate-400 mb-4 font-semibold uppercase tracking-wider">
                                             <span>{article.date}</span>
-                                            <span className="w-1 h-1 rounded-full bg-gray-300" />
+                                            <span className="w-1 h-1 rounded-full bg-slate-300" />
                                             <span>{article.author}</span>
                                         </div>
-                                        <h3 className="text-xl font-bold text-[#212529] mb-4 group-hover:text-[#004c8c] transition-colors leading-snug">
+                                        <h3 className="text-xl font-bold text-slate-950 mb-4 group-hover:text-[#00b5ad] transition-colors leading-snug">
                                             {article.title}
                                         </h3>
-                                        <p className="text-gray-500 text-sm leading-relaxed mb-6 flex-1">
+                                        <p className="text-slate-500 text-sm leading-relaxed mb-6 flex-1">
                                             {article.excerpt}
                                         </p>
-                                        <div className="flex items-center text-[#004c8c] text-sm font-bold uppercase tracking-wider group-hover:gap-3 transition-all">
+                                        <div className="flex items-center text-[#00134d] text-sm font-bold uppercase tracking-wider group-hover:gap-3 transition-all">
                                             Read Article <ArrowRight size={16} className="ml-2" />
                                         </div>
                                     </div>
@@ -157,7 +161,7 @@ export default function BlogPage() {
                     </div>
 
                     {/* Newsletter CTA */}
-                    <div className="mt-24 bg-[#004c8c] rounded-3xl p-12 md:p-20 text-center text-white relative overflow-hidden">
+                    <div className="mt-24 bg-[#00134d] rounded-3xl p-12 md:p-20 text-center text-white relative overflow-hidden">
                         <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-[100px] -mr-20 -mt-20"></div>
 
                         <div className="relative z-10 max-w-2xl mx-auto">
@@ -170,7 +174,7 @@ export default function BlogPage() {
                                     placeholder="Enter your email address"
                                     className="flex-1 px-6 py-4 rounded-full bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:outline-none focus:bg-white/20 focus:border-white/50 transition-all font-medium"
                                 />
-                                <button className="px-8 py-4 rounded-full bg-[#f68d2e] text-white font-bold uppercase tracking-wide hover:shadow-lg hover:scale-105 transition-all">
+                                <button className="px-8 py-4 rounded-full bg-[#00b5ad] text-white font-bold uppercase tracking-wide hover:shadow-lg hover:scale-105 transition-all">
                                     Subscribe
                                 </button>
                             </form>
