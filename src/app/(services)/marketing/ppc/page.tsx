@@ -8,7 +8,7 @@ export default function PpcPage() {
         <ServiceLayout
             title="Pay-Per-Click Management"
             subtitle="Instant Traffic & Leads"
-            description="Maximize your ad spend with precision-targeted PPC campaigns. We manage Google Ads, Bing, and Display networks to generate immediate results."
+            description="PPC management: Google Ads, Bing Ads, display advertising, remarketing. Maximize ROI on ad spend. Instant traffic and qualified leads."
             features={[
                 {
                     title: "Google Ads",

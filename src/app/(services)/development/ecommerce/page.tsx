@@ -8,7 +8,7 @@ export default function EcommercePage() {
         <ServiceLayout
             title="Ecommerce Solutions"
             subtitle="Drive Sales Online"
-            description="Build a powerful online store that converts visitors into loyal customers. We create custom ecommerce experiences tailored to your products."
+            description="Custom ecommerce development: online stores, shopping cart, payment gateways (Stripe, Razorpay), inventory management. High-converting ecommerce websites."
             features={[
                 {
                     title: "Custom Storefronts",

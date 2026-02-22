@@ -8,7 +8,7 @@ export default function LogoDesignPage() {
         <ServiceLayout
             title="Logo Design Services"
             subtitle="Iconic Brand Marks"
-            description="Your logo is the face of your business. We craft timeless, memorable logos that distill your brand's essence into a powerful visual symbol."
+            description="Professional logo design: custom logos, brand marks, vector files. Memorable logos for your business. Full ownership and source files included."
             features={[
                 {
                     title: "Custom Design",

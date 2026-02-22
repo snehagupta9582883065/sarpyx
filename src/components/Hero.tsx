@@ -49,7 +49,7 @@ export function Hero() {
                                 <div className="flex items-center gap-4 group cursor-pointer w-fit">
                                     <div className="flex items-center -space-x-1">
                                         {[1, 2, 3, 4, 5].map((stars) => (
-                                            <Star key={stars} className="w-5 h-5 text-orange-400 fill-orange-400 drop-shadow-sm group-hover:scale-110 transition-transform" style={{ transitionDelay: `${stars * 50}ms` }} />
+                                            <Star key={stars} className="w-5 h-5 text-[#2ECCB7] fill-[#2ECCB7] drop-shadow-sm group-hover:scale-110 transition-transform" style={{ transitionDelay: `${stars * 50}ms` }} />
                                         ))}
                                     </div>
                                     <div className="h-4 w-[1px] bg-gray-300"></div>

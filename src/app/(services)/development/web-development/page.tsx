@@ -1,14 +1,14 @@
 "use client"
 
 import { ServiceLayout } from "@/components/templates/ServiceLayout"
-import { Code2, Smartphone, Globe, Cloud, Layout, Shield } from "lucide-react"
+import { Code2, Smartphone, Globe, Cloud, Layout, Shield, Zap } from "lucide-react"
 
 export default function WebDevelopmentPage() {
     return (
         <ServiceLayout
             title="Custom Web Development"
             subtitle="Engineering Digital Excellence"
-            description="We build high-performance, scalable, and secure websites that drive business growth. From complex enterprise platforms to stunning brand showcases."
+            description="Custom web development with Next.js, React, and Node.js. We build fast, SEO-optimized websites and web applications—responsive, scalable, and built for growth."
             features={[
                 {
                     title: "Full-Stack Solutions",
@@ -74,5 +74,3 @@ export default function WebDevelopmentPage() {
     )
 }
 
-// Icon import helper
-import { Zap } from "lucide-react"

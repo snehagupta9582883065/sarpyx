@@ -4,14 +4,13 @@
 
 @layer base {
   :root {
-    --background: #ffffff;
-    --foreground: #0f172a;
-    --primary: #10b981;
-    --primary-dark: #059669;
-    --secondary: #f8fafc;
-    --accent: #10b981;
-    --border: #e2e8f0;
-    --selection: rgba(16, 185, 129, 0.1);
+    --background: #f9fafb;
+    --foreground: #111827;
+  }
+
+  .dark {
+    --background: #0f0f0f;
+    --foreground: #ffffff;
   }
 
   html,
@@ -26,6 +25,7 @@
     color: var(--foreground);
     @apply font-sans antialiased selection:bg-[#00b5ad]/10 selection:text-[#00134d];
     min-height: 100vh;
+    font-feature-settings: "kern" 1, "liga" 1;
   }
 
   /* Premium Scrollbar */
@@ -37,18 +37,46 @@
     background: #f8fafc;
   }
 
+  .dark ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+  }
+
   ::-webkit-scrollbar-thumb {
     background: #cbd5e1;
     border-radius: 10px;
     border: 2px solid #f8fafc;
   }
 
+  .dark ::-webkit-scrollbar-thumb {
+    background: #404040;
+    border-color: #1a1a1a;
+  }
+
   ::-webkit-scrollbar-thumb:hover {
     background: #94a3b8;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: #525252;
   }
 }
 
 @layer utilities {
+  .mesh-gradient {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 181, 173, 0.06), transparent);
+  }
+
+  .noise-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.015;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  }
+
   .text-gradient {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-700;
   }
@@ -62,7 +90,7 @@
   }
 
   .glass-card {
-    @apply bg-white/40 backdrop-blur-md border border-slate-200/50 shadow-lg;
+    @apply bg-white/60 backdrop-blur-xl border border-slate-100/80 shadow-[0_24px_48px_-12px_rgba(15,23,42,0.06)];
   }
 
   .soft-shadow {
@@ -270,11 +298,11 @@
 
 @layer components {
   .btn-sarpyx {
-    @apply inline-flex items-center justify-center px-8 py-4 font-black uppercase tracking-widest text-[10px] rounded-full transition-all duration-300 active:scale-95;
+    @apply inline-flex items-center justify-center px-8 py-4 font-semibold uppercase tracking-wider text-xs rounded-lg transition-all duration-300 active:scale-95 font-heading;
   }
 
   .btn-primary {
-    @apply bg-[#00134d] text-white hover:bg-[#00b5ad] shadow-lg shadow-[#00134d]/20 hover:shadow-[#00b5ad]/30;
+    @apply rounded-lg bg-[#00134d] text-white hover:bg-[#00b5ad] shadow-lg shadow-[#00134d]/20 hover:shadow-[#00b5ad]/30;
   }
 
   .btn-outline {
@@ -282,15 +310,60 @@
   }
 
   .btn-action {
-    @apply bg-[#00134d] text-white hover:bg-[#00b5ad] shadow-xl shadow-[#00134d]/20 hover:shadow-[#00b5ad]/20;
+    @apply bg-sarpyx-orange text-white hover:bg-sarpyx-orange-dark shadow-xl shadow-sarpyx-orange/20 hover:shadow-sarpyx-orange/30;
   }
 
   .heading-xl {
-    @apply text-[2.75rem] md:text-[3.5rem] font-black leading-[1.1] tracking-[-0.04em] uppercase text-slate-950;
+    @apply text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold font-serif leading-[1.2] tracking-tight text-gray-900 dark:text-white;
   }
 
   .heading-lg {
-    @apply text-[2rem] md:text-[2.75rem] font-black leading-[1.2] tracking-[-0.03em] uppercase text-slate-950;
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold font-serif leading-[1.2] tracking-tight text-gray-900 dark:text-white;
+  }
+
+  .label-sm {
+    @apply text-xs font-semibold uppercase tracking-wider text-slate-500;
+  }
+
+  .label-xs {
+    @apply text-[11px] font-semibold uppercase tracking-widest text-slate-400;
+  }
+
+  /* Service Pillar Cards */
+  .service-pillar {
+    @apply relative overflow-hidden rounded-[2rem] p-8 transition-all duration-500;
+    border: 1px solid transparent;
+    background: linear-gradient(white, white) padding-box, linear-gradient(135deg, rgba(0,181,173,0.15), rgba(0,19,77,0.08)) border-box;
+  }
+
+  .service-pillar:hover {
+    box-shadow: 0 24px 48px -12px rgba(0, 181, 173, 0.15), 0 0 0 1px rgba(0, 181, 173, 0.1);
+    transform: translateY(-4px);
+  }
+
+  /* Case Study Card */
+  .case-card {
+    @apply relative overflow-hidden rounded-[2rem] transition-all duration-700;
+    box-shadow: 0 4px 24px -4px rgba(15, 23, 42, 0.08);
+  }
+
+  .case-card:hover {
+    box-shadow: 0 32px 64px -12px rgba(0, 19, 77, 0.2);
+  }
+
+  /* Process Step Connector */
+  .process-connector {
+    position: relative;
+  }
+
+  .process-connector::before {
+    content: '';
+    position: absolute;
+    left: 40px;
+    top: 100%;
+    width: 2px;
+    height: 32px;
+    background: linear-gradient(to bottom, rgba(0, 181, 173, 0.3), transparent);
   }
 }
 

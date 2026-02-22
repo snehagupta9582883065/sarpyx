@@ -8,7 +8,7 @@ export default function GraphicDesignPage() {
         <ServiceLayout
             title="Graphic Design Services"
             subtitle="Visual Storytelling"
-            description="Captivate your audience with stunning visuals. From marketing materials to digital assets, we create designs that communicate your brand's message effectively."
+            description="Graphic design: marketing collateral, social media graphics, infographics, print design. Professional visuals that communicate your brand effectively."
             features={[
                 {
                     title: "Marketing Collateral",

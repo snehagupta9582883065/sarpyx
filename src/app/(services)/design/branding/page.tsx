@@ -8,7 +8,7 @@ export default function BrandingPage() {
         <ServiceLayout
             title="Brand Identity Services"
             subtitle="Build a Legacy"
-            description="More than just a logo. We build comprehensive brand identities that resonate with your audience and stand the test of time."
+            description="Brand identity: brand strategy, visual identity, guidelines, naming. Complete brand systems—logo, colors, typography—for lasting brand recognition."
             features={[
                 {
                     title: "Brand Strategy",

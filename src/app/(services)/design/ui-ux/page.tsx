@@ -8,7 +8,7 @@ export default function UiUxPage() {
         <ServiceLayout
             title="UI/UX Design"
             subtitle="Experience Design"
-            description="Create digital products that are a joy to use. We blend aesthetics with usability to build interfaces that engage users and drive goals."
+            description="UI/UX design: user research, wireframing, prototyping, usability testing. Create websites and apps that users love. Figma, responsive design."
             features={[
                 {
                     title: "User Research",

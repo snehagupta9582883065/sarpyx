@@ -8,7 +8,7 @@ export default function SocialMediaPage() {
         <ServiceLayout
             title="Social Media Marketing"
             subtitle="Engage & Grow"
-            description="Build a loyal community and drive brand awareness. We create authentic connections on Instagram, LinkedIn, Facebook, and Twitter."
+            description="Social media marketing: Instagram, LinkedIn, Facebook, content creation, community management. Grow engagement and brand awareness."
             features={[
                 {
                     title: "Strategy & Planning",

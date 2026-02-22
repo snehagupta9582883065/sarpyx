@@ -1,9 +1,7 @@
 "use client"
 
-import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { X, CheckCircle2, ArrowRight } from "lucide-react"
-import { cn } from "@/lib/utils"
+import { X } from "lucide-react"
 import { ProposalForm } from "@/components/ProposalForm"
 
 interface ProposalModalProps {
@@ -22,7 +20,7 @@ export function ProposalModal({ isOpen, onClose }: ProposalModalProps) {
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                         onClick={onClose}
-                        className="absolute inset-0 bg-slate-900/60 backdrop-blur-md cursor-pointer"
+                        className="absolute inset-0 bg-black/50 dark:bg-black/70 backdrop-blur-xl cursor-pointer"
                     />
 
                     {/* Modal Container */}
@@ -35,7 +33,7 @@ export function ProposalModal({ isOpen, onClose }: ProposalModalProps) {
                         <div className="relative">
                             <button
                                 onClick={onClose}
-                                className="absolute -top-12 right-0 md:-right-12 p-2 text-white/80 hover:text-white hover:bg-white/10 rounded-full transition-all"
+                                className="absolute -top-12 right-0 md:-right-12 p-2.5 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-white/10 rounded-full transition-all"
                             >
                                 <X size={24} />
                             </button>

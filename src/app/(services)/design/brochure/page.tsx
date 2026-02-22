@@ -8,7 +8,7 @@ export default function BrochurePage() {
         <ServiceLayout
             title="Brochure Design"
             subtitle="Tangible Marketing"
-            description="Create a lasting impression with professionally designed brochures, catalogs, and company profiles. Perfect for trade shows, meetings, and mailers."
+            description="Brochure design: company profiles, product catalogs, tri-fold brochures, sales sheets. Print-ready marketing materials for trade shows and outreach."
             features={[
                 {
                     title: "Company Profiles",

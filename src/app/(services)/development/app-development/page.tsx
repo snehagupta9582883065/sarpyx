@@ -8,7 +8,7 @@ export default function AppDevelopmentPage() {
         <ServiceLayout
             title="Mobile App Development"
             subtitle="Native & Cross-Platform"
-            description="Transform your ideas into powerful mobile experiences. We craft intuitive iOS and Android apps that users love to engage with."
+            description="Mobile app development for iOS and Android. React Native and Flutter cross-platform apps, plus native Swift and Kotlin. Build apps users love."
             features={[
                 {
                     title: "iOS Development",

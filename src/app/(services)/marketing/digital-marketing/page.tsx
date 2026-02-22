@@ -8,7 +8,7 @@ export default function DigitalMarketingPage() {
         <ServiceLayout
             title="360° Digital Marketing"
             subtitle="Growth Driven Strategies"
-            description="Accelerate your growth with data-driven marketing campaigns. We combine creativity with analytics to drive qualified traffic and revenue."
+            description="Digital marketing: SEO, PPC, social media, content strategy. Data-driven campaigns to grow traffic, leads, and revenue. Full-funnel marketing."
             features={[
                 {
                     title: "Strategic Planning",

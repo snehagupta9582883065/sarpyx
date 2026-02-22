@@ -8,7 +8,7 @@ export default function SeoPage() {
         <ServiceLayout
             title="Search Engine Optimization"
             subtitle="Dominate Search Results"
-            description="Rank higher, drive organic traffic, and build long-term authority. Our white-hat SEO strategies deliver sustainable growth."
+            description="Professional SEO services: keyword research, technical SEO, on-page optimization, link building, local SEO. Rank higher on Google and grow organic traffic."
             features={[
                 {
                     title: "Technical SEO",
@@ -37,7 +37,7 @@ export default function SeoPage() {
                 },
                 {
                     title: "Competitor Analysis",
-                    description: "reversing engineering competitor strategies to uncover new opportunities.",
+                    description: "Reverse-engineering competitor SEO strategies to uncover ranking opportunities and content gaps.",
                     icon: BarChart
                 }
             ]}

@@ -8,7 +8,7 @@ export default function MaintenancePage() {
         <ServiceLayout
             title="Website Maintenance"
             subtitle="Reliable Support & Care"
-            description="Keep your website secure, fast, and up-to-date. Our dedicated team ensures your digital presence is always running at peak performance."
+            description="Website maintenance: security updates, uptime monitoring, backups, content updates. Keep your site fast, secure, and running at peak performance."
             features={[
                 {
                     title: "Security Updates",

@@ -4,29 +4,29 @@ import { Reveal } from "@/components/Animations/Reveal"
 
 export default function PrivacyPolicy() {
     return (
-        <main className="min-h-screen bg-white text-[#212529]">
+        <main className="min-h-screen bg-gray-50 dark:bg-sarpyx-dark text-gray-900 dark:text-white transition-colors duration-300">
             <Navbar />
 
-            <section className="pt-40 pb-20 px-6">
+            <section className="pt-32 pb-16 px-6">
                 <div className="container max-w-3xl mx-auto">
                     <Reveal width="100%">
-                        <div className="text-center mb-16 border-b border-gray-100 pb-12">
-                            <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">Privacy Policy</h1>
-                            <p className="text-gray-500 font-medium">
+                        <div className="text-center mb-10 sm:mb-12 border-b border-gray-200 dark:border-white/5 pb-8 sm:pb-10">
+                            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-serif mb-4 text-gray-900 dark:text-white">Privacy Policy</h1>
+                            <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 font-medium">
                                 Last updated: {new Date().toLocaleDateString()}
                             </p>
                         </div>
                     </Reveal>
 
                     <Reveal delay={0.1} width="100%">
-                        <div className="prose prose-lg prose-slate max-w-none prose-headings:font-bold prose-headings:text-[#212529] prose-a:text-blue-600 hover:prose-a:text-blue-700 transition-colors">
-                            <p className="lead text-xl text-gray-600 mb-12 font-medium">
-                                At KalayanDrishti, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website or use our services.
+                        <div className="prose prose-base sm:prose-lg dark:prose-invert prose-slate max-w-none prose-headings:font-bold prose-headings:text-gray-900 dark:prose-headings:text-white prose-a:text-sarpyx-orange hover:prose-a:text-sarpyx-orange-dark transition-colors">
+                            <p className="lead text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 sm:mb-10 font-medium">
+                                At Sarpyx, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website or use our services.
                             </p>
 
-                            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 mb-12">
-                                <h3 className="text-lg font-bold mb-3 text-[#004c8c] mt-0">Quick Summary</h3>
-                                <ul className="mb-0 space-y-2 text-gray-600">
+                            <div className="bg-white dark:bg-sarpyx-dark-card p-8 rounded-2xl border border-gray-200 dark:border-white/5 mb-12">
+                                <h3 className="text-lg font-bold mb-3 text-sarpyx-orange mt-0">Quick Summary</h3>
+                                <ul className="mb-0 space-y-2 text-gray-600 dark:text-gray-400">
                                     <li>We collect information to provide better services.</li>
                                     <li>We do not sell your personal data to third parties.</li>
                                     <li>You have the right to access and control your data.</li>
@@ -62,17 +62,17 @@ export default function PrivacyPolicy() {
                                 We have implemented appropriate technical and organizational security measures designed to protect the security of any personal information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure.
                             </p>
 
-                            <hr className="my-12 border-gray-100" />
+                            <hr className="my-12 border-gray-200 dark:border-white/5" />
 
                             <h3>Contact Us</h3>
                             <p>
                                 If you have questions or comments about this policy, you may email us or contact us by post at:
                             </p>
-                            <address className="not-italic bg-gray-50 p-6 rounded-xl border border-gray-100 mt-6">
-                                <strong>KalayanDrishti</strong><br />
+                            <address className="not-italic bg-white dark:bg-sarpyx-dark-card p-6 rounded-xl border border-gray-200 dark:border-white/5 mt-6">
+                                <strong>Sarpyx</strong><br />
                                 Jaypee Aman, Noida Sector 151<br />
                                 Noida<br />
-                                <a href="mailto:ishupachouri817@gmail.com" className="text-blue-600 hover:underline">ishupachouri817@gmail.com</a>
+                                <a href="mailto:ishupachouri817@gmail.com" className="text-sarpyx-orange hover:underline">ishupachouri817@gmail.com</a>
                             </address>
                         </div>
                     </Reveal>

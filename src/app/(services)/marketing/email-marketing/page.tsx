@@ -8,7 +8,7 @@ export default function EmailMarketingPage() {
         <ServiceLayout
             title="Email Marketing"
             subtitle="Retention & Revenue"
-            description="Turn subscribers into repeat buyers. We craft personalized email campaigns and automation flows that nurture leads and drive sales."
+            description="Email marketing: automation flows, newsletters, abandoned cart, lead nurturing. High-ROI email campaigns to retain customers and drive sales."
             features={[
                 {
                     title: "Automated Flows",

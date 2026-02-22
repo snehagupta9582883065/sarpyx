@@ -8,7 +8,7 @@ export default function ShopifyPage() {
         <ServiceLayout
             title="Shopify Development"
             subtitle="Certified Shopify Partners"
-            description="Leverage the world's leading ecommerce platform. We build high-converting Shopify stores that are easy to manage and scale."
+            description="Shopify development: custom themes, Shopify Plus, migration from WooCommerce or Magento. We build high-converting, SEO-friendly Shopify stores."
             features={[
                 {
                     title: "Theme Customization",
