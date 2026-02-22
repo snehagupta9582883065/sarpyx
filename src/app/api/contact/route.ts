@@ -18,7 +18,7 @@ export async function POST(req: Request) {
 
         const mailOptions = {
             from: `"Sarpyx Leads" <${process.env.SMTP_USER}>`,
-            to: 'ishupachouri816@gmail.com',
+            to: process.env.LEAD_RECIPIENT || process.env.SMTP_USER,
             subject: `New Lead: ${name} - ${projectType}`,
             html: `
         <div style="font-family: sans-serif; padding: 20px; color: #333; max-width: 600px; border: 1px solid #eee; border-radius: 12px;">
